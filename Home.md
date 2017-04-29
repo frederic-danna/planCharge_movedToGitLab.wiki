@@ -1,1 +1,5 @@
-Une appli avec IHM en JavaFX pour gérer le plan de charge d'une équipe d'un centre de service.
+# Espace de documentation de l'application "PlanCharge"
+
+Application pour gérer le plan de charge d'une équipe d'un centre de service
+
+Application écrite en Java, avec IHM en JavaFX.
