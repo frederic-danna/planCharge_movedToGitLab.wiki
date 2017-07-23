@@ -4,7 +4,7 @@ Application de gestion du plan de charge d'une équipe (d'un centre de service).
 
 ## Règles de gestion
 
-Voir les [pages dédiées](wiki/R%C3%A8gles-de-gestion).
+Voir les [pages dédiées](wiki/Règles-de-gestion).
 
 # Comment ?
 
