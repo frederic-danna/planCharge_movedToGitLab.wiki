@@ -3,3 +3,7 @@
 Application de gestion du plan de charge d'une équipe (d'un centre de service).
 
 Application écrite en Java (JDK 8), avec IHM en JavaFX 8 (FXML).
+
+# Règles de gestion
+
+Voir les [pages dédiées]<>.
