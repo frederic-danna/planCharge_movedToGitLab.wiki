@@ -3,3 +3,6 @@
   * [RG sur les référentiels](Règles-de-gestion-%3A-Référentiels)
     * [RG sur les jours fériés](Règles-de-gestion-%3A-Référentiels-%3A-Jours-fériés)
   * [RG sur la gestion](Règles-de-gestion-%3A-Gestion)
+    * [RG sur les jours fériés](Règles-de-gestion-%3A-Gestion-%3A-Disponibilités)
+    * [RG sur les jours fériés](Règles-de-gestion-%3A-Gestion-%3A-Tâches)
+    * [RG sur les jours fériés](Règles-de-gestion-%3A-Gestion-%3A-Charges)
