@@ -1,0 +1,1 @@
+* RG : Règle de Gestion
