@@ -1,4 +1,4 @@
-# `RG_Ref_JourFerie_DateObli1. gatoire` Date obligatoire
+# `RG_Ref_JourFerie_DateObligatoire` Date obligatoire
 
 Tout jour férié doit préciser une date.
 
