@@ -2,4 +2,4 @@
 
 Application pour gérer le plan de charge d'une équipe d'un centre de service
 
-Application écrite en Java, avec IHM en JavaFX.
+Application écrite en Java, avec IHM en JavaFX (FXML).
