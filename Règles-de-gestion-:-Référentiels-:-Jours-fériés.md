@@ -1,7 +1,7 @@
 
 ***
 
-`RG_Ref_JourFerie_DateObligatoire` Date obligatoire
+### `RG_Ref_JourFerie_DateObligatoire` Date obligatoire
 
 > Tout jour férié doit préciser une date.
 
@@ -11,7 +11,7 @@ Autrement dit, la date du jour férié est obligatoire. Si le jour n'est pas sti
 
 ***
 
-`RG_Ref_JourFerie_UniciteJour` Unicité du jour
+### `RG_Ref_JourFerie_UniciteJour` Unicité du jour
 
 > Un jour férié ne peut apparaître plus d'1 fois.
 
