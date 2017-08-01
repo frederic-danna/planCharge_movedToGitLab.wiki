@@ -7,7 +7,7 @@
 
 Autrement dit, la date du jour férié est obligatoire. Si le jour n'est pas stipulé, afficher l'erreur :
 
-    Le jour férié est requis.
+    La date du jour férié est requise.
 
 ***
 
