@@ -28,3 +28,15 @@ Autrement dit, le nom est obligatoire. Si le nom n'est pas stipulé, afficher l'
 
 > Un nom est requis pour `trigramme`.
 
+***
+
+### `RG_Ref_RessHum_PrenomObligatoire` Prénom obligatoire
+
+    Toute RH doit avoir un prénom.
+
+Prérequis : RG_Ref_RessHum_TrigrammeObligatoire
+
+Autrement dit, le prénom est obligatoire. Si le prénom n'est pas stipulé, afficher l'erreur :
+
+> Un prénom est requis pour `trigramme`.
+
