@@ -4,6 +4,7 @@
   * [globales](Règles-de-gestion-%3A-Globales)
   * [sur les référentiels](Règles-de-gestion-%3A-Référentiels)
     * [sur les jours fériés](Règles-de-gestion-%3A-Référentiels-%3A-Jours-fériés)
+    * [sur les ressources humaines](Règles-de-gestion-%3A-Référentiels-%3A-Ressources-humaines)
   * [sur la gestion](Règles-de-gestion-%3A-Gestion)
     * [sur les disponibilités](Règles-de-gestion-%3A-Gestion-%3A-Disponibilités)
     * [sur les tâches](Règles-de-gestion-%3A-Gestion-%3A-Tâches)
