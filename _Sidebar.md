@@ -1,6 +1,7 @@
 * [Accueil](https://github.com/bugmaker31/planCharge/wiki)
 * [Glossaire](Glossaire)
 * [Règles de gestion](Règles-de-gestion)
+  * [RG globales](Règles-de-gestion-%3A-Global)
   * [RG sur les référentiels](Règles-de-gestion-%3A-Référentiels)
     * [RG sur les jours fériés](Règles-de-gestion-%3A-Référentiels-%3A-Jours-fériés)
   * [RG sur la gestion](Règles-de-gestion-%3A-Gestion)
