@@ -2,7 +2,7 @@
 
 Application de gestion du plan de charge d'une équipe (d'un centre de service).
 
-Les règles de gestion sont listées sur les [pages dédiées du wiki](wiki/Règles-de-gestion).
+Les règles de gestion sont listées sur les [pages dédiées du wiki](Règles-de-gestion).
 
 # Comment ?
 
