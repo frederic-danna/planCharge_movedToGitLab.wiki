@@ -40,3 +40,15 @@ Autrement dit, le prénom est obligatoire. Si le prénom n'est pas stipulé, aff
 
 > Un prénom est requis pour `trigramme`.
 
+***
+
+### `RG_Ref_RessHum_SocieteObligatoire` Société obligatoire
+
+    Toute RH doit avoir une société.
+
+Prérequis : RG_Ref_RessHum_TrigrammeObligatoire
+
+Autrement dit, la société est obligatoire. Si la société n'est pas stipulée, afficher l'erreur :
+
+> Une société est requise pour `trigramme`.
+
