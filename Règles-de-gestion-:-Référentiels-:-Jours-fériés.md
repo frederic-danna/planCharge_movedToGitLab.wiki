@@ -15,6 +15,6 @@ Autrement dit, la date du jour férié est obligatoire. Si le jour n'est pas sti
 
 > Un jour férié ne peut apparaître plus d'1 fois.
 
-Si un jour férié `J` est recensé plus d'1 fois, afficher l'erreur :
+Si un jour férié est recensé plus d'1 fois, afficher l'erreur :
 
-    Le jour férié `J` apparaît plus d'une fois.
+    Le jour férié `date` apparaît plus d'une fois.
