@@ -1,4 +1,4 @@
 Cette section contient l'ensemble des règles de gestion (RG) à considérer :
-- globales
-- sur les référentiels
-- sur la gestion
+- [globales](Règles-de-gestion-%3A-Globales)
+- [sur les référentiels](Règles-de-gestion-%3A-Référentiels)
+- [sur la gestion](Règles-de-gestion-%3A-Gestion)
