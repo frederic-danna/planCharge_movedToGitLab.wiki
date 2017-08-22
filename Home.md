@@ -1,12 +1,10 @@
-# Quoi ?
+# Qui/Quoi/Comment ?
 
-Application de gestion du plan de charge d'une équipe (d'un centre de service).
+**C'est quoi ?** Ceci est une application de gestion du plan de charge d'une équipe (d'un centre de service, par exemple). Pour un aperçu fonctionnel, voir les règles de gestion qui sont décrites dans les [pages dédiées du wiki](Règles-de-gestion).
 
-Les règles de gestion sont listées sur les [pages dédiées du wiki](Règles-de-gestion).
+**Par qui ?** Par moi tout seul (personne ne m'aime ;-))
 
-# Comment ?
-
-Application écrite en Java (JDK 8), avec IHM en JavaFX 8 (FXML).
+**Comment ?** Le métier est codé Java (JDK 8). L'IHM est écrite en JavaFX 8 (FXML).
 
 # Feuille de route
 
