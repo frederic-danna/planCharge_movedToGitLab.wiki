@@ -4,6 +4,6 @@
   * [globales](Règles-de-gestion-%3A-Globales)
   * [sur les référentiels](Règles-de-gestion-%3A-Référentiels)
   * [sur la gestion](Règles-de-gestion-%3A-Gestion)
-* Déploiement
-* [Installation](https://github.com/bugmaker31/planCharge/blob/master/INSTALL.md)
+* [Déploiement](https://github.com/bugmaker31/planCharge/blob/master/INSTALL.md)
+* [Installation]
 * Utilisation
