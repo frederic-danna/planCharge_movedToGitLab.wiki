@@ -8,3 +8,6 @@ Les règles de gestion sont listées sur les [pages dédiées du wiki](Règles-d
 
 Application écrite en Java (JDK 8), avec IHM en JavaFX 8 (FXML).
 
+# Feuille de route
+
+[Evo/ano prioritaires](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+label%3APrio%3Dhaute)
