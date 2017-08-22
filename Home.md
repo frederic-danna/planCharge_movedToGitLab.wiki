@@ -8,4 +8,5 @@
 
 # Feuille de route
 
-[Evo/ano prioritaires](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+label%3APrio%3Dhaute)
+- [Evo/ano en cours](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+label%3A%22Statut%3DEn+cours%22)
+- [Evo/ano prioritaires](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+label%3APrio%3Dhaute)
