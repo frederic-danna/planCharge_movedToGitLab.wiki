@@ -13,3 +13,4 @@
 - [Versions prévues](https://github.com/bugmaker31/planCharge/milestones) :
   - [Evo/ano prévues en v1.0](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0)
   - [Evo/ano prévues en v2.0](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+milestone%3Av2.0)
+- [Evo/ano non prévues](https://github.com/bugmaker31/planCharge/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone)
