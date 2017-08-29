@@ -1,6 +1,6 @@
-### `RG_Gestion_Dispo_FormatNbrJour` Format d'un nombre de jours
+### `RG_Gestion_Dispo_FormatNbrJourAbsence` Format d'un nombre de jours
 
-    TODO
+    Un nombre de jour d'absence dans une période (semaine ou trimestre) est forcément un multiple d'1 demi-journée.
 
 TODO
 
