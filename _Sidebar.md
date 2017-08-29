@@ -3,6 +3,11 @@
 * [Règles métier](Règles-de-gestion)
   * [globales](Règles-de-gestion-%3A-Globales)
   * [sur les référentiels](Règles-de-gestion-%3A-Référentiels)
+    - [jours fériés](Règles-de-gestion-%3A-Référentiels-%3A-Jours-fériés)
+    - [ressources humaines](Règles-de-gestion-%3A-Référentiels-%3A-Ressources-humaines)
+    - profils
+    - projets / applications
+    - importances
   * [sur la gestion](Règles-de-gestion-%3A-Gestion)
     * [des disponibilités](Règles-de-gestion-%3A-Disponibilités)
 * [Déploiement](https://github.com/bugmaker31/planCharge/blob/master/INSTALL.md)
