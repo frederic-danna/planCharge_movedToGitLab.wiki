@@ -10,6 +10,8 @@
     - importances
   * [sur la gestion](Règles-de-gestion-%3A-Gestion)
     * [des disponibilités](Règles-de-gestion-%3A-Disponibilités)
+    * [des tâches](Règles-de-gestion-%3A-Tâches)
+    * [des charges](Règles-de-gestion-%3A-Charges)
 * [Déploiement](https://github.com/bugmaker31/planCharge/blob/master/INSTALL.md)
 * Installation
 * Utilisation
