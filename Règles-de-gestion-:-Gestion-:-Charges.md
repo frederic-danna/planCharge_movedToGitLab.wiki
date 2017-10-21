@@ -6,7 +6,7 @@ Dans ce cas, afficher un message pour la 1ère période de surcharge (_i.e._ la 
  
 > Le profil `code du profil` est surchargé du `début de la 1ère période surcharge` au  `fin de la 1ère période de surcharge`.
 
-***
+---
 
 ### `RG_Gest_Charge_RessHumainesNonSurchargees` Aucune ressource humaine ne doit être surchargée
 
@@ -15,3 +15,19 @@ Dans ce cas, afficher un message pour la 1ère période de surcharge (_i.e._ la 
 Dans ce cas, afficher un message pour la 1ère période de surcharge (_i.e._ la + proche de la date d'état) :
  
 > La ressource `trigramme de la ressource` est surchargée du `début de la 1ère période surcharge` au  `fin de la 1ère période de surcharge`.
+
+---
+
+### `RG_Gest_Charge_ProvisionInfOuEgaleDispo` La provision de charge doit être inférieur ou égale à la disponibilité de la ressource affectée à la tâche
+
+    Lorsqu'on provisionne de la charge pour une tâche, si une ressource est affectée à la tâche, ne pas provisionner plus que la disponibilité de la ressource sur la période considérée. Typiquement, si la ressource est absente sur une semaine, ne pas provisionner de charge du tout pour cette semaine-là.
+
+Dans ce cas, afficher un message pour la 1ère période de surcharge (_i.e._ la + proche de la date d'état) :
+ 
+> La ressource `trigramme de la ressource` est surchargée du `début de la 1ère période surcharge` au  `fin de la 1ère période de surcharge`.
+
+
+
+
+
+
